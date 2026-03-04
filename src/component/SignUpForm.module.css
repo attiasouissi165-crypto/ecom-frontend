@@ -1,0 +1,12 @@
+/* SignUpForm.module.css */
+.error {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.containerPaper {
+  padding: 2rem;
+  margin-top: 4rem;
+}
